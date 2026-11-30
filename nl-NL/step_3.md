@@ -101,7 +101,7 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > ```blocks3
 > +when green flag clicked
 > +forever
-> +switch costume to (cloth1 v)
+> +switch costume to (vaatdoek1 v)
 > end
 > ```
 
@@ -116,7 +116,7 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > forever
 > +if <(schoon) = [waar]> then
 > else
-> switch costume to (cloth1 v)
+> switch costume to (vaatdoek1 v)
 > end
 > end
 > ```
@@ -133,7 +133,7 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > if <(schoon) = [waar]> then
 > +switch costume to (hand v)
 > else
-> switch costume to (cloth1 v)
+> switch costume to (vaatdoek1 v)
 > end
 > end
 > ```
@@ -152,7 +152,7 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > else
 > +if <(zeep) = [waar]> then
 > else
-> switch costume to (cloth1 v)
+> switch costume to (vaatdoek1 v)
 > end
 > end
 > end
@@ -171,9 +171,9 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > switch costume to (hand v)
 > else
 > if <(zeep) = [waar]> then
-> +switch costume to (cloth2 v)
+> +switch costume to (vaatdoek2 v)
 > else
-> switch costume to (cloth1 v)
+> switch costume to (vaatdoek1 v)
 > end
 > end
 > end

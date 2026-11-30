@@ -94,7 +94,7 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > set [liedje v] to (1)
 > end
 > if <(liedje) = (1)> then
-> +play sound (song1 v) until done
+> +play sound (liedje1 v) until done
 > else
 > end
 > end
@@ -113,7 +113,7 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > set [liedje v] to (1)
 > end
 > if <(liedje) = (1)> then
-> play sound (song1 v) until done
+> play sound (liedje1 v) until done
 > else
 > +if <(liedje) = (2)> then
 > else
@@ -135,10 +135,10 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > set [liedje v] to (1)
 > end
 > if <(liedje) = (1)> then
-> play sound (song1 v) until done
+> play sound (liedje1 v) until done
 > else
 > if <(liedje) = (2)> then
-> +play sound (song2 v) until done
+> +play sound (liedje2 v) until done
 > else
 > end
 > end
@@ -158,12 +158,12 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > set [liedje v] to (1)
 > end
 > if <(liedje) = (1)> then
-> play sound (song1 v) until done
+> play sound (liedje1 v) until done
 > else
 > if <(liedje) = (2)> then
-> play sound (song2 v) until done
+> play sound (liedje2 v) until done
 > else
-> +play sound (song3 v) until done
+> +play sound (liedje3 v) until done
 > end
 > end
 > end
@@ -182,12 +182,12 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > set [liedje v] to (1)
 > end
 > if <(liedje) = (1)> then
-> play sound (song1 v) until done
+> play sound (liedje1 v) until done
 > else
 > if <(liedje) = (2)> then
-> play sound (song2 v) until done
+> play sound (liedje2 v) until done
 > else
-> play sound (song3 v) until done
+> play sound (liedje3 v) until done
 > end
 > end
 > +change [liedje v] by (1)
