@@ -78,8 +78,8 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 >
 > ```blocks3
 > when this sprite clicked
-> if <(schoon) = [false]> then
-> if <(zeep) = [true]> then
+> if <(schoon) = [niet waar]> then
+> if <(zeep) = [waar]> then
 > repeat until <(costume [nummer v]) = (6)>
 > wait until <mouse down?>
 > +start sound (pick random (1) to (4))

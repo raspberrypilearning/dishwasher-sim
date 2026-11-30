@@ -147,7 +147,7 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(schoon) = [true]> then
+> if <(schoon) = [waar]> then
 > switch costume to (hand v)
 > else
 > +if <(zeep) = [waar]> then
