@@ -26,8 +26,8 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > set [schone borden v] to (0)
 > set [schoon v] to [niet waar]
 > set [zeep v] to [niet waar]
-> +set [song v] to (pick random (1) to (3))
-> +set [music volume v] to (25)
+> +set [liedje v] to (pick random (1) to (3))
+> +set [muziek volume v] to (25)
 > +broadcast (muziek afspelen v)
 > broadcast (item (pick random (1) to (length of [spullen v])) of [spullen v])
 > ```
@@ -53,8 +53,8 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > ```blocks3
 > when I receive (muziek afspelen v)
 > forever
-> +if <(song) > (3)> then
-> +set [song v] to (1)
+> +if <(liedje) > (3)> then
+> +set [liedje v] to (1)
 > end
 > end
 > ```
@@ -72,10 +72,10 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > ```blocks3
 > when I receive (muziek afspelen v)
 > forever
-> if <(song) > (3)> then
-> set [song v] to (1)
+> if <(liedje) > (3)> then
+> set [liedje v] to (1)
 > end
-> +if <(song) = (1)> then
+> +if <(liedje) = (1)> then
 > else
 > end
 > end
@@ -90,10 +90,10 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > ```blocks3
 > when I receive (muziek afspelen v)
 > forever
-> if <(song) > (3)> then
-> set [song v] to (1)
+> if <(liedje) > (3)> then
+> set [liedje v] to (1)
 > end
-> if <(song) = (1)> then
+> if <(liedje) = (1)> then
 > +play sound (song1 v) until done
 > else
 > end
@@ -109,13 +109,13 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > ```blocks3
 > when I receive (muziek afspelen v)
 > forever
-> if <(song) > (3)> then
-> set [song v] to (1)
+> if <(liedje) > (3)> then
+> set [liedje v] to (1)
 > end
-> if <(song) = (1)> then
+> if <(liedje) = (1)> then
 > play sound (song1 v) until done
 > else
-> +if <(song) = (2)> then
+> +if <(liedje) = (2)> then
 > else
 > end
 > end
@@ -131,13 +131,13 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > ```blocks3
 > when I receive (muziek afspelen v)
 > forever
-> if <(song) > (3)> then
-> set [song v] to (1)
+> if <(liedje) > (3)> then
+> set [liedje v] to (1)
 > end
-> if <(song) = (1)> then
+> if <(liedje) = (1)> then
 > play sound (song1 v) until done
 > else
-> if <(song) = (2)> then
+> if <(liedje) = (2)> then
 > +play sound (song2 v) until done
 > else
 > end
@@ -154,13 +154,13 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > ```blocks3
 > when I receive (muziek afspelen v)
 > forever
-> if <(song) > (3)> then
-> set [song v] to (1)
+> if <(liedje) > (3)> then
+> set [liedje v] to (1)
 > end
-> if <(song) = (1)> then
+> if <(liedje) = (1)> then
 > play sound (song1 v) until done
 > else
-> if <(song) = (2)> then
+> if <(liedje) = (2)> then
 > play sound (song2 v) until done
 > else
 > +play sound (song3 v) until done
@@ -178,19 +178,19 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > ```blocks3
 > when I receive (muziek afspelen v)
 > forever
-> if <(song) > (3)> then
-> set [song v] to (1)
+> if <(liedje) > (3)> then
+> set [liedje v] to (1)
 > end
-> if <(song) = (1)> then
+> if <(liedje) = (1)> then
 > play sound (song1 v) until done
 > else
-> if <(song) = (2)> then
+> if <(liedje) = (2)> then
 > play sound (song2 v) until done
 > else
 > play sound (song3 v) until done
 > end
 > end
-> +change [song v] by (1)
+> +change [liedje v] by (1)
 > end
 > ```
 
@@ -238,7 +238,7 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 >
 > ```blocks3
 > +when this sprite clicked
-> +broadcast (skip v)
+> +broadcast (overslaan v)
 > ```
 
 > [!TASK]
@@ -248,7 +248,7 @@ Voeg achtergrondmuziek, een volumeregelaar en een knop toe om naar het volgende 
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> +when I receive (skip v)
+> +when I receive (overslaan v)
 > +stop all sounds
 > ```
 >

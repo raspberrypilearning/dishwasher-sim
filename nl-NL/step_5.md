@@ -45,7 +45,7 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 > when this sprite clicked
 > if <(schoon) = [niet waar]> then
 > if <(zeep) = [waar]> then
-> +repeat until <(costume [number v]) = (6)>
+> +repeat until <(costume [nummer v]) = (6)>
 > end
 > else
 > end
@@ -62,7 +62,7 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 > when this sprite clicked
 > if <(schoon) = [niet waar]> then
 > if <(zeep) = [waar]> then
-> repeat until <(costume [number v]) = (6)>
+> repeat until <(costume [nummer v]) = (6)>
 > +wait until <mouse down?>
 > end
 > else
@@ -80,7 +80,7 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 > when this sprite clicked
 > if <(schoon) = [false]> then
 > if <(zeep) = [true]> then
-> repeat until <(costume [number v]) = (6)>
+> repeat until <(costume [nummer v]) = (6)>
 > wait until <mouse down?>
 > +start sound (pick random (1) to (4))
 > +next costume
@@ -101,7 +101,7 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 > when this sprite clicked
 > if <(schoon) = [niet waar]> then
 > if <(zeep) = [waar]> then
-> repeat until <(costume [number v]) = (6)>
+> repeat until <(costume [nummer v]) = (6)>
 > wait until <mouse down?>
 > start sound (pick random (1) to (4))
 > next costume

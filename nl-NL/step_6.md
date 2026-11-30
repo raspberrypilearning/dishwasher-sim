@@ -41,7 +41,7 @@ Zodra de kom schoon is, laat de speler deze op het rek zetten en een schoon bord
 > start sound (Coin v)
 > set [zeep v] to [niet waar]
 > set drag mode [sleepbaar v]
-> +wait until <touching (rack v)?>
+> +wait until <touching (afdruiprek)?>
 > +repeat (60)
 > +change size by (-2)
 > end
@@ -56,7 +56,7 @@ Zodra de kom schoon is, laat de speler deze op het rek zetten en een schoon bord
 > <img src="images/bowl-thumb.png" alt="The bowl sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (clean v)
+> when I receive (schoon v)
 > start sound (Coin v)
 > set [schoon v] to [niet waar]
 > set drag mode [sleepbaar v]
