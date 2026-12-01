@@ -1,7 +1,7 @@
 title: Dishwasher simulator
 hero_image: images/banner.png
 description: Make a dishwashing game in this Code Club arcade project.
-listed: false
+listed: true
 pdf: false
 steps:
   - title: What you will make
