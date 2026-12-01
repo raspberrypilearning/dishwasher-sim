@@ -60,7 +60,7 @@ Zodra de kom schoon is, laat de speler deze op het rek zetten en een schoon bord
 > start sound (Coin v)
 > set [schoon v] to [niet waar]
 > set drag mode [sleepbaar v]
-> wait until <touching (rack v)?>
+> wait until <touching (afdruiprek v)?>
 > repeat (60)
 > change size by (-2)
 > end
@@ -84,7 +84,7 @@ Zodra de kom schoon is, laat de speler deze op het rek zetten en een schoon bord
 > start sound (Coin v)
 > set [zeep v] to [niet waar]
 > set drag mode [sleepbaar v]
-> wait until <touching (rack v)?>
+> wait until <touching (afdruiprek v)?>
 > repeat (60)
 > change size by (-2)
 > end
