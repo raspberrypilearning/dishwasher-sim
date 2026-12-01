@@ -1,8 +1,7 @@
----
 title: Afwassimulator
 hero_image: images/banner.png
 description: Maak een afwasspel in dit Code Club arcade-project.
-listed: false
+listed: true
 pdf: false
 steps:
   - title: Wat ga je maken
