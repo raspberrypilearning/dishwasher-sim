@@ -11,7 +11,7 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > ```blocks3
 > +when this sprite clicked
 > +start sound (Bubbles v)
-> +set [zeep v] to [waar]
+> +set [soap v] to [true]
 > ```
 
 > [!TASK]
@@ -22,8 +22,8 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 >
 > ```blocks3
 > +when green flag clicked
-> +set drag mode [niet sleepbaar v]
-> +go to [achtergrond v] layer
+> +set drag mode [not draggable v]
+> +go to [back v] layer
 > ```
 
 > [!TIP]
@@ -101,7 +101,7 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > ```blocks3
 > +when green flag clicked
 > +forever
-> +switch costume to (vaatdoek1 v)
+> +switch costume to (cloth1 v)
 > end
 > ```
 
@@ -114,9 +114,9 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > ```blocks3
 > when green flag clicked
 > forever
-> +if <(schoon) = [waar]> then
+> +if <(clean) = [true]> then
 > else
-> switch costume to (vaatdoek1 v)
+> switch costume to (cloth1 v)
 > end
 > end
 > ```
@@ -130,10 +130,10 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(schoon) = [waar]> then
+> if <(clean) = [true]> then
 > +switch costume to (hand v)
 > else
-> switch costume to (vaatdoek1 v)
+> switch costume to (cloth1 v)
 > end
 > end
 > ```
@@ -147,12 +147,12 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(schoon) = [waar]> then
+> if <(clean) = [true]> then
 > switch costume to (hand v)
 > else
-> +if <(zeep) = [waar]> then
+> +if <(soap) = [true]> then
 > else
-> switch costume to (vaatdoek1 v)
+> switch costume to (cloth1 v)
 > end
 > end
 > end
@@ -167,13 +167,13 @@ Maak de zeep klikbaar en laat het vaatdoekje veranderen om de spelstatus weer te
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(schoon) = [waar]> then
+> if <(clean) = [true]> then
 > switch costume to (hand v)
 > else
-> if <(zeep) = [waar]> then
-> +switch costume to (vaatdoek2 v)
+> if <(soap) = [true]> then
+> +switch costume to (cloth2 v)
 > else
-> switch costume to (vaatdoek1 v)
+> switch costume to (cloth1 v)
 > end
 > end
 > end
