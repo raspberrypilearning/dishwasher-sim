@@ -63,7 +63,7 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 > if <(propre) = [faux]> then
 > if <(savon) = [vrai]> then
 > repeat until <(costume [numéro v]) = (6)>
-> +wait until <souris pressée ?>
+> +wait until <mouse down?>
 > end
 > else
 > end
@@ -81,7 +81,7 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 > if <(propre) = [faux]> then
 > if <(savon) = [vrai]> then
 > repeat until <(costume [numéro v]) = (6)>
-> wait until <souris pressée ?>
+> wait until <mouse down?>
 > +start sound (pick random (1) to (4))
 > +next costume
 > +wait (0.2) seconds
@@ -102,7 +102,7 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 > if <(propre) = [faux]> then
 > if <(savon) = [vrai]> then
 > repeat until <(costume [numéro v]) = (6)>
-> wait until <souris pressée ?>
+> wait until <mouse down?>
 > start sound (pick random (1) to (4))
 > next costume
 > wait (0.2) seconds
@@ -124,7 +124,7 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 > if <(propre) = [faux]> then
 > if <(savon) = [vrai]> then
 > repeat until <(costume [numéro v]) = (6)>
-> wait until <souris pressée ?>
+> wait until <mouse down?>
 > start sound (pick random (1) to (4))
 > next costume
 > wait (0.2) seconds

@@ -94,7 +94,7 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > set [chanson v] to (1)
 > end
 > if <(chanson) = (1)> then
-> +play sound (song1 v) until done
+> +play sound (chanson1 v) until done
 > else
 > end
 > end
@@ -113,7 +113,7 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > set [chanson v] to (1)
 > end
 > if <(chanson) = (1)> then
-> play sound (song1 v) until done
+> play sound (chanson1 v) until done
 > else
 > +if <(chanson) = (2)> then
 > else
@@ -135,10 +135,10 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > set [chanson v] to (1)
 > end
 > if <(chanson) = (1)> then
-> play sound (song1 v) until done
+> play sound (chanson1 v) until done
 > else
 > if <(chanson) = (2)> then
-> +play sound (song2 v) until done
+> +play sound (chanson2 v) until done
 > else
 > end
 > end
@@ -158,12 +158,12 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > set [chanson v] to (1)
 > end
 > if <(chanson) = (1)> then
-> play sound (song1 v) until done
+> play sound (chanson1 v) until done
 > else
 > if <(chanson) = (2)> then
-> play sound (song2 v) until done
+> play sound (chanson2 v) until done
 > else
-> +play sound (song3 v) until done
+> +play sound (chanson3 v) until done
 > end
 > end
 > end
@@ -182,12 +182,12 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > set [chanson v] to (1)
 > end
 > if <(chanson) = (1)> then
-> play sound (song1 v) until done
+> play sound (chanson1 v) until done
 > else
 > if <(chanson) = (2)> then
-> play sound (song2 v) until done
+> play sound (chanson2 v) until done
 > else
-> play sound (song3 v) until done
+> play sound (chason3 v) until done
 > end
 > end
 > +change [chanson v] by (1)

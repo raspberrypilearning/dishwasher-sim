@@ -28,7 +28,7 @@ Le projet de démarrage nomme ce sprite `bol` et ses costumes `1` à `6`. Le cos
 > ```blocks3
 > +when I receive (bol v)
 > +switch costume to (1)
-> +set [propre v] to [false]
+> +set [propre v] to [faux]
 > +set size to (0) %
 > +go to x: (0) y: (-120)
 > +show
