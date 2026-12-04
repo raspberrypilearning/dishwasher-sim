@@ -40,10 +40,10 @@ Configure l'état du jeu, place le rack et fais en sorte que la serviette suive 
 >
 > ```blocks3
 > +when green flag clicked
-> +set [clean plates v] to (0)
-> +set [clean v] to [false]
-> +set [soap v] to [false]
-> +broadcast (bowl v)
+> +set [assiettes propres v] to (0)
+> +set [propre v] to [faux]
+> +set [savon v] to [faux]
+> +broadcast (bol v)
 > ```
 
 > [!TIP]
@@ -60,10 +60,10 @@ Configure l'état du jeu, place le rack et fais en sorte que la serviette suive 
 >
 > ```blocks3
 > when green flag clicked
-> set [clean plates v] to (0)
-> set [clean v] to [false]
-> set [soap v] to [false]
-> +broadcast (item (pick random (1) to (length of [stuff v])) of [stuff v])
+> set [assiettes propres v] to (0)
+> set [propre v] to [false]
+> set [savon v] to [false]
+> +broadcast (item (pick random (1) to (length of [choses v])) of [choses v])
 > ```
 
 > [!TASK]
@@ -92,8 +92,8 @@ Configure l'état du jeu, place le rack et fais en sorte que la serviette suive 
 > ```blocks3
 > +when green flag clicked
 > +forever
-> +go to (mouse-pointer v)
-> +go to [front v] layer
+> +go to (pointeur de souris v)
+> +go to [avant v] layer
 > end
 > ```
 

@@ -26,13 +26,13 @@ Le projet de démarrage nomme ce sprite `bol` et ses costumes `1` à `6`. Le cos
 > <img src="images/bowl-thumb.png" alt="The bowl sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
-> +when I receive (bowl v)
+> +when I receive (bol v)
 > +switch costume to (1)
-> +set [clean v] to [false]
+> +set [propre v] to [false]
 > +set size to (0) %
 > +go to x: (0) y: (-120)
 > +show
-> +set drag mode [not draggable v]
+> +set drag mode [non glissable v]
 > ```
 
 > [!TASK]
@@ -42,13 +42,13 @@ Le projet de démarrage nomme ce sprite `bol` et ses costumes `1` à `6`. Le cos
 > <img src="images/bowl-thumb.png" alt="The bowl sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (bowl v)
+> when I receive (bol v)
 > switch costume to (1)
-> set [clean v] to [false]
+> set [propre v] to [faux]
 > set size to (0) %
 > go to x: (0) y: (-120)
 > show
-> set drag mode [not draggable v]
+> set drag mode [non glissable v]
 > +repeat (20)
 > +change y by (6)
 > +change size by (6)
@@ -62,19 +62,19 @@ Le projet de démarrage nomme ce sprite `bol` et ses costumes `1` à `6`. Le cos
 > <img src="images/bowl-thumb.png" alt="The bowl sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (bowl v)
+> when I receive (bol v)
 > switch costume to (1)
-> set [clean v] to [false]
+> set [propre v] to [faux]
 > set size to (0) %
 > go to x: (0) y: (-120)
 > show
-> set drag mode [not draggable v]
+> set drag mode [non glissable v]
 > repeat (20)
 > change y by (6)
 > change size by (6)
 > end
-> +wait until <(clean) = [true]>
-> +broadcast (clean v)
+> +wait until <(propre) = [vrai]>
+> +broadcast (propre v)
 > ```
 
 > [!TASK]

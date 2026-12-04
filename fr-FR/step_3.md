@@ -11,7 +11,7 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > +when this sprite clicked
 > +start sound (Bubbles v)
-> +set [soap v] to [true]
+> +set [savon v] to [vrai]
 > ```
 
 > [!TASK]
@@ -22,8 +22,8 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 >
 > ```blocks3
 > +when green flag clicked
-> +set drag mode [not draggable v]
-> +go to [back v] layer
+> +set drag mode [non glissable v]
+> +go to [arrière v] layer
 > ```
 
 > [!TIP]
@@ -101,7 +101,7 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > +when green flag clicked
 > +forever
-> +switch costume to (cloth1 v)
+> +switch costume to (serviette1 v)
 > end
 > ```
 
@@ -114,9 +114,9 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > when green flag clicked
 > forever
-> +if <(clean) = [true]> then
+> +if <(propre) = [vrai]> then
 > else
-> switch costume to (cloth1 v)
+> switch costume to (serviette1 v)
 > end
 > end
 > ```
@@ -130,10 +130,10 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(clean) = [true]> then
-> +switch costume to (hand v)
+> if <(propre) = [vrai]> then
+> +switch costume to (main v)
 > else
-> switch costume to (cloth1 v)
+> switch costume to (serviette1 v)
 > end
 > end
 > ```
@@ -147,12 +147,12 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(clean) = [true]> then
-> switch costume to (hand v)
+> if <(propre) = [vrai]> then
+> switch costume to (main v)
 > else
-> +if <(soap) = [true]> then
+> +if <(savon) = [vrai]> then
 > else
-> switch costume to (cloth1 v)
+> switch costume to (serviette1 v)
 > end
 > end
 > end
@@ -167,13 +167,13 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(clean) = [true]> then
-> switch costume to (hand v)
+> if <(propre) = [vrai]> then
+> switch costume to (main v)
 > else
-> if <(soap) = [true]> then
-> +switch costume to (cloth2 v)
+> if <(savon) = [vrai]> then
+> +switch costume to (serviette2 v)
 > else
-> switch costume to (cloth1 v)
+> switch costume to (serviette1 v)
 > end
 > end
 > end

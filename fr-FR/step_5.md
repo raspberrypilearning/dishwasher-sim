@@ -16,7 +16,7 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 >
 > ```blocks3
 > +when this sprite clicked
-> +if <(clean) = [false]> then
+> +if <(propre) = [faux]> then
 > end
 > ```
 
@@ -28,8 +28,8 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 >
 > ```blocks3
 > when this sprite clicked
-> if <(clean) = [false]> then
-> +if <(soap) = [true]> then
+> if <(propre) = [faux]> then
+> +if <(savon) = [vrai]> then
 > else
 > end
 > end
@@ -43,9 +43,9 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 >
 > ```blocks3
 > when this sprite clicked
-> if <(clean) = [false]> then
-> if <(soap) = [true]> then
-> +repeat until <(costume [number v]) = (6)>
+> if <(propre) = [faux]> then
+> if <(savon) = [vrai]> then
+> +repeat until <(costume [numéro v]) = (6)>
 > end
 > else
 > end
@@ -60,10 +60,10 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 >
 > ```blocks3
 > when this sprite clicked
-> if <(clean) = [false]> then
-> if <(soap) = [true]> then
-> repeat until <(costume [number v]) = (6)>
-> +wait until <mouse down?>
+> if <(propre) = [faux]> then
+> if <(savon) = [vrai]> then
+> repeat until <(costume [numéro v]) = (6)>
+> +wait until <souris pressée ?>
 > end
 > else
 > end
@@ -78,10 +78,10 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 >
 > ```blocks3
 > when this sprite clicked
-> if <(clean) = [false]> then
-> if <(soap) = [true]> then
-> repeat until <(costume [number v]) = (6)>
-> wait until <mouse down?>
+> if <(propre) = [faux]> then
+> if <(savon) = [vrai]> then
+> repeat until <(costume [numéro v]) = (6)>
+> wait until <souris pressée ?>
 > +start sound (pick random (1) to (4))
 > +next costume
 > +wait (0.2) seconds
@@ -99,15 +99,15 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 >
 > ```blocks3
 > when this sprite clicked
-> if <(clean) = [false]> then
-> if <(soap) = [true]> then
-> repeat until <(costume [number v]) = (6)>
-> wait until <mouse down?>
+> if <(propre) = [faux]> then
+> if <(savon) = [vrai]> then
+> repeat until <(costume [numéro v]) = (6)>
+> wait until <souris pressée ?>
 > start sound (pick random (1) to (4))
 > next costume
 > wait (0.2) seconds
 > end
-> +set [clean v] to [true]
+> +set [propre v] to [vrai]
 > else
 > end
 > end
@@ -121,17 +121,17 @@ Fais en sorte que le joueur ou la joueuse ajoute du savon, puis frotte les costu
 >
 > ```blocks3
 > when this sprite clicked
-> if <(clean) = [false]> then
-> if <(soap) = [true]> then
-> repeat until <(costume [number v]) = (6)>
-> wait until <mouse down?>
+> if <(propre) = [faux]> then
+> if <(savon) = [vrai]> then
+> repeat until <(costume [numéro v]) = (6)>
+> wait until <souris pressée ?>
 > start sound (pick random (1) to (4))
 > next costume
 > wait (0.2) seconds
 > end
-> set [clean v] to [true]
+> set [propre v] to [vrai]
 > else
-> +say [You need soap!] for (2) seconds
+> +say [Tu as besoin de savon !] for (2) seconds
 > +start sound (Collect v)
 > end
 > end
