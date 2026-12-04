@@ -70,7 +70,7 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (play music v)
+> when I receive (jouer musique v)
 > forever
 > if <(chanson) > (3)> then
 > set [chanson v] to (1)
