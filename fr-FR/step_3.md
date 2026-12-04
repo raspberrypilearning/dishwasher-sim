@@ -140,7 +140,7 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 
 > [!TASK]
 >
-> À l'intérieur du bloc `sinon`{:class="block3control"}, ajoute un autre bloc `si () alors sinon`{:class="block3control"}`pour vérifier si le joueur ou la joueuse a ramassé du savon. Garde la serviette sèche dans la nouvelle partie`sinon\`{:class="block3control"}.
+> À l'intérieur du bloc `sinon`{:class="block3control"}, ajoute un autre bloc `si () alors sinon`{:class="block3control"} pour vérifier si le joueur ou la joueuse a ramassé du savon. Garde la serviette sèche dans la nouvelle partie `sinon`{:class="block3control"}.
 >
 > <img src="images/cloth-thumb.png" alt="The cloth sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
