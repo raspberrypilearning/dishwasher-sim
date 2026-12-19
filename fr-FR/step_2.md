@@ -32,7 +32,7 @@ Configure l'état du jeu, place le rack et fais en sorte que la serviette suive 
 
 > [!TASK]
 >
-> Ajoute le script ci-dessous à la scène pour réinitialiser le jeu. Dans ce projet, les variables `propre`{:class="block3variables"} et `savon`{:class="block3variables"} ne stockent que `vrai` ou `faux`, initialise donc les deux avec la valeur booléenne `faux`.
+> Ajoute le script ci-dessous à la scène pour réinitialiser le jeu. Dans ce projet, les variables `propre`{:class="block3variables"} et `savon`{:class="block3variables"} ne stockent que `true` ou `false`, initialise donc les deux avec la valeur booléenne `false`.
 >
 > Dans le menu du bloc `envoyer à tous ()`{:class="block3events"}, choisis **Nouveau message**. Nomme-le `bol`.
 >
@@ -40,15 +40,15 @@ Configure l'état du jeu, place le rack et fais en sorte que la serviette suive 
 >
 > ```blocks3
 > +when green flag clicked
-> +set [assiettes propres v] to (0)
-> +set [propre v] to [faux]
-> +set [savon v] to [faux]
-> +broadcast (bol v)
+> +set [clean plates v] to (0)
+> +set [clean v] to [false]
+> +set [soap v] to [false]
+> +broadcast (bowl v)
 > ```
 
 > [!TIP]
 >
-> Initialiser une variable signifie lui attribuer une valeur de départ. Ici, le jeu commence avec un score de `0`, et `propre` et `savon` sont définis sur `faux`.
+> Initialiser une variable signifie lui attribuer une valeur de départ. Ici, le jeu commence avec un score de `0`, et `propre` et `savon` sont définis sur `false`.
 
 > [!TASK]
 >
@@ -60,10 +60,10 @@ Configure l'état du jeu, place le rack et fais en sorte que la serviette suive 
 >
 > ```blocks3
 > when green flag clicked
-> set [assiettes propres v] to (0)
-> set [propre v] to [faux]
-> set [savon v] to [faux]
-> +broadcast (item (pick random (1) to (length of [choses v])) of [choses v])
+> set [clean plates v] to (0)
+> set [clean v] to [false]
+> set [soap v] to [false]
+> +broadcast (item (pick random (1) to (length of [stuff v])) of [stuff v])
 > ```
 
 > [!TASK]
@@ -92,8 +92,8 @@ Configure l'état du jeu, place le rack et fais en sorte que la serviette suive 
 > ```blocks3
 > +when green flag clicked
 > +forever
-> +go to (pointeur de souris v)
-> +go to [avant v] layer
+> +go to (mouse-pointer v)
+> +go to [front v] layer
 > end
 > ```
 

@@ -16,7 +16,7 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 >
 > ```blocks3
 > +when this sprite clicked
-> +if <(schoon) = [niet waar]> then
+> +if <(clean) = [false]> then
 > end
 > ```
 
@@ -28,8 +28,8 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 >
 > ```blocks3
 > when this sprite clicked
-> if <(schoon) = [niet waar]> then
-> +if <(zeep) = [waar]> then
+> if <(clean) = [false]> then
+> +if <(soap) = [true]> then
 > else
 > end
 > end
@@ -43,9 +43,9 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 >
 > ```blocks3
 > when this sprite clicked
-> if <(schoon) = [niet waar]> then
-> if <(zeep) = [waar]> then
-> +repeat until <(costume [nummer v]) = (6)>
+> if <(clean) = [false]> then
+> if <(soap) = [true]> then
+> +repeat until <(costume [number v]) = (6)>
 > end
 > else
 > end
@@ -60,9 +60,9 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 >
 > ```blocks3
 > when this sprite clicked
-> if <(schoon) = [niet waar]> then
-> if <(zeep) = [waar]> then
-> repeat until <(costume [nummer v]) = (6)>
+> if <(clean) = [false]> then
+> if <(soap) = [true]> then
+> repeat until <(costume [number v]) = (6)>
 > +wait until <mouse down?>
 > end
 > else
@@ -78,9 +78,9 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 >
 > ```blocks3
 > when this sprite clicked
-> if <(schoon) = [niet waar]> then
-> if <(zeep) = [waar]> then
-> repeat until <(costume [nummer v]) = (6)>
+> if <(clean) = [false]> then
+> if <(soap) = [true]> then
+> repeat until <(costume [number v]) = (6)>
 > wait until <mouse down?>
 > +start sound (pick random (1) to (4))
 > +next costume
@@ -99,15 +99,15 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 >
 > ```blocks3
 > when this sprite clicked
-> if <(schoon) = [niet waar]> then
-> if <(zeep) = [waar]> then
-> repeat until <(costume [nummer v]) = (6)>
+> if <(clean) = [false]> then
+> if <(soap) = [true]> then
+> repeat until <(costume [number v]) = (6)>
 > wait until <mouse down?>
 > start sound (pick random (1) to (4))
 > next costume
 > wait (0.2) seconds
 > end
-> +set [schoon v] to [waar]
+> +set [clean v] to [true]
 > else
 > end
 > end
@@ -121,17 +121,17 @@ Laat de speler zeep toevoegen en vervolgens door de vuile uiterlijken heen de ko
 >
 > ```blocks3
 > when this sprite clicked
-> if <(schoon) = [niet waar]> then
-> if <(zeep) = [waar]> then
-> repeat until <(costume [nummer v]) = (6)>
+> if <(clean) = [false]> then
+> if <(soap) = [true]> then
+> repeat until <(costume [number v]) = (6)>
 > wait until <mouse down?>
 > start sound (pick random (1) to (4))
 > next costume
 > wait (0.2) seconds
 > end
-> set [schoon v] to [waar]
+> set [clean v] to [true]
 > else
-> +say [Je hebt zeep nodig!] for (2) seconds
+> +say [You need soap!] for (2) seconds
 > +start sound (Collect v)
 > end
 > end

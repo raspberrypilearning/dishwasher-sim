@@ -9,8 +9,8 @@ Une fois le bol propre, laisse le joueur ou la joueuse le faire glisser dans le 
 > <img src="images/cloth-thumb.png" alt="The cloth sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
-> +when I receive (propre v)
-> +say [Place-la dans le rack !] for (2) seconds
+> +when I receive (clean v)
+> +say [Now put it in the rack!] for (2) seconds
 > ```
 >
 > **Vérifier :** Nettoie le bol. La serviette devrait te dire de le mettre dans le rack.
@@ -22,10 +22,10 @@ Une fois le bol propre, laisse le joueur ou la joueuse le faire glisser dans le 
 > <img src="images/bowl-thumb.png" alt="The bowl sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
-> +when I receive (propre v)
+> +when I receive (clean v)
 > +start sound (Coin v)
-> +set [savon v] to [faux]
-> +set drag mode [glissable v]
+> +set [soap v] to [false]
+> +set drag mode [draggable v]
 > ```
 >
 > **Vérifier :** Nettoie de nouveau le bol. Tu devrais maintenant pouvoir le faire glisser.
@@ -37,10 +37,10 @@ Une fois le bol propre, laisse le joueur ou la joueuse le faire glisser dans le 
 > <img src="images/bowl-thumb.png" alt="The bowl sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (propre v)
+> when I receive (clean v)
 > start sound (Coin v)
-> set [savon v] to [faux]
-> set drag mode [glissable v]
+> set [soap v] to [false]
+> set drag mode [draggable v]
 > +wait until <touching (rack v)?>
 > +repeat (60)
 > +change size by (-2)
@@ -56,19 +56,19 @@ Une fois le bol propre, laisse le joueur ou la joueuse le faire glisser dans le 
 > <img src="images/bowl-thumb.png" alt="The bowl sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (propre v)
+> when I receive (clean v)
 > start sound (Coin v)
-> set [savon v] to [faux]
-> set drag mode [glissable v]
+> set [soap v] to [false]
+> set drag mode [draggable v]
 > wait until <touching (rack v)?>
 > repeat (60)
 > change size by (-2)
 > end
-> +change [assiettes propres v] by (1)
+> +change [clean plates v] by (1)
 > +hide
 > +set size to (0) %
 > +go to x: (0) y: (-140)
-> +set [propre v] to [faux]
+> +set [clean v] to [false]
 > ```
 >
 > **Vérifier :** Mets le bol propre dans le rack. Il devrait disparaître et le score `assiettes propres`{:class="block3variables"} devrait augmenter.
@@ -80,20 +80,20 @@ Une fois le bol propre, laisse le joueur ou la joueuse le faire glisser dans le 
 > <img src="images/bowl-thumb.png" alt="The bowl sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (propre v)
+> when I receive (clean v)
 > start sound (Coin v)
-> set [savon v] to [faux]
-> set drag mode [glissable v]
+> set [soap v] to [false]
+> set drag mode [draggable v]
 > wait until <touching (rack v)?>
 > repeat (60)
 > change size by (-2)
 > end
-> change [assiettes propres v] by (1)
+> change [clean plates v] by (1)
 > hide
 > set size to (0) %
 > go to x: (0) y: (-140)
-> set [propre v] to [faux]
-> +broadcast (item (pick random (1) to (length of [choses v])) of [choses v])
+> set [clean v] to [false]
+> +broadcast (item (pick random (1) to (length of [stuff v])) of [stuff v])
 > ```
 
 > [!TASK]

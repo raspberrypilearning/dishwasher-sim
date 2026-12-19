@@ -11,7 +11,7 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > +when this sprite clicked
 > +start sound (Bubbles v)
-> +set [savon v] to [vrai]
+> +set [soap v] to [true]
 > ```
 
 > [!TASK]
@@ -22,8 +22,8 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 >
 > ```blocks3
 > +when green flag clicked
-> +set drag mode [non glissable v]
-> +go to [arrière v] layer
+> +set drag mode [not draggable v]
+> +go to [back v] layer
 > ```
 
 > [!TIP]
@@ -101,7 +101,7 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > +when green flag clicked
 > +forever
-> +switch costume to (serviette1 v)
+> +switch costume to (cloth1 v)
 > end
 > ```
 
@@ -114,9 +114,9 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > when green flag clicked
 > forever
-> +if <(propre) = [vrai]> then
+> +if <(clean) = [true]> then
 > else
-> switch costume to (serviette1 v)
+> switch costume to (cloth1 v)
 > end
 > end
 > ```
@@ -130,29 +130,29 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(propre) = [vrai]> then
-> +switch costume to (main v)
+> if <(clean) = [true]> then
+> +switch costume to (hand v)
 > else
-> switch costume to (serviette1 v)
+> switch costume to (cloth1 v)
 > end
 > end
 > ```
 
 > [!TASK]
 >
-> À l'intérieur du bloc `sinon`{:class="block3control"}, ajoute un autre bloc `si () alors sinon`{:class="block3control"} pour vérifier si le joueur ou la joueuse a ramassé du savon. Garde la serviette sèche dans la nouvelle partie `sinon`{:class="block3control"}.
+> À l'intérieur du bloc `sinon`{:class="block3control"}, ajoute un autre bloc `si () alors sinon`{:class="block3control"}`pour vérifier si le joueur ou la joueuse a ramassé du savon. Garde la serviette sèche dans la nouvelle partie`sinon\`{:class="block3control"}.
 >
 > <img src="images/cloth-thumb.png" alt="The cloth sprite thumbnail." width="138" height="105" style="object-fit: contain;">
 >
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(propre) = [vrai]> then
-> switch costume to (main v)
+> if <(clean) = [true]> then
+> switch costume to (hand v)
 > else
-> +if <(savon) = [vrai]> then
+> +if <(soap) = [true]> then
 > else
-> switch costume to (serviette1 v)
+> switch costume to (cloth1 v)
 > end
 > end
 > end
@@ -167,13 +167,13 @@ Rends le savon cliquable et fais en sorte que la serviette change pour indiquer 
 > ```blocks3
 > when green flag clicked
 > forever
-> if <(propre) = [vrai]> then
-> switch costume to (main v)
+> if <(clean) = [true]> then
+> switch costume to (hand v)
 > else
-> if <(savon) = [vrai]> then
-> +switch costume to (serviette2 v)
+> if <(soap) = [true]> then
+> +switch costume to (cloth2 v)
 > else
-> switch costume to (serviette1 v)
+> switch costume to (cloth1 v)
 > end
 > end
 > end

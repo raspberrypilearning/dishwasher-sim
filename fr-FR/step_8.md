@@ -23,13 +23,13 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 >
 > ```blocks3
 > when green flag clicked
-> set [assiettes propres v] to (0)
-> set [propre v] to [faux]
-> set [savon v] to [faux]
-> +set [chanson v] to (pick random (1) to (3))
-> +set [volume de la musique v] to (25)
-> +broadcast (jouer musique v)
-> broadcast (item (pick random (1) to (length of [choses v])) of [choses v])
+> set [clean plates v] to (0)
+> set [clean v] to [false]
+> set [soap v] to [false]
+> +set [song v] to (pick random (1) to (3))
+> +set [music volume v] to (25)
+> +broadcast (play music v)
+> broadcast (item (pick random (1) to (length of [stuff v])) of [stuff v])
 > ```
 
 > [!TASK]
@@ -39,7 +39,7 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> +when I receive (jouer musique v)
+> +when I receive (play music v)
 > +forever
 > end
 > ```
@@ -51,10 +51,10 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (jouer musique v)
+> when I receive (play music v)
 > forever
-> +if <(chanson) > (3)> then
-> +set [chanson v] to (1)
+> +if <(song) > (3)> then
+> +set [song v] to (1)
 > end
 > end
 > ```
@@ -70,12 +70,12 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (jouer musique v)
+> when I receive (play music v)
 > forever
-> if <(chanson) > (3)> then
-> set [chanson v] to (1)
+> if <(song) > (3)> then
+> set [song v] to (1)
 > end
-> +if <(chanson) = (1)> then
+> +if <(song) = (1)> then
 > else
 > end
 > end
@@ -88,13 +88,13 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (jouer musique v)
+> when I receive (play music v)
 > forever
-> if <(chanson) > (3)> then
-> set [chanson v] to (1)
+> if <(song) > (3)> then
+> set [song v] to (1)
 > end
-> if <(chanson) = (1)> then
-> +play sound (chanson1 v) until done
+> if <(song) = (1)> then
+> +play sound (song1 v) until done
 > else
 > end
 > end
@@ -107,15 +107,15 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (jouer musique v)
+> when I receive (play music v)
 > forever
-> if <(chanson) > (3)> then
-> set [chanson v] to (1)
+> if <(song) > (3)> then
+> set [song v] to (1)
 > end
-> if <(chanson) = (1)> then
-> play sound (chanson1 v) until done
+> if <(song) = (1)> then
+> play sound (song1 v) until done
 > else
-> +if <(chanson) = (2)> then
+> +if <(song) = (2)> then
 > else
 > end
 > end
@@ -129,16 +129,16 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (jouer musique v)
+> when I receive (play music v)
 > forever
-> if <(chanson) > (3)> then
-> set [chanson v] to (1)
+> if <(song) > (3)> then
+> set [song v] to (1)
 > end
-> if <(chanson) = (1)> then
-> play sound (chanson1 v) until done
+> if <(song) = (1)> then
+> play sound (song1 v) until done
 > else
-> if <(chanson) = (2)> then
-> +play sound (chanson2 v) until done
+> if <(song) = (2)> then
+> +play sound (song2 v) until done
 > else
 > end
 > end
@@ -152,18 +152,18 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (jouer musique v)
+> when I receive (play music v)
 > forever
-> if <(chanson) > (3)> then
-> set [chanson v] to (1)
+> if <(song) > (3)> then
+> set [song v] to (1)
 > end
-> if <(chanson) = (1)> then
-> play sound (chanson1 v) until done
+> if <(song) = (1)> then
+> play sound (song1 v) until done
 > else
-> if <(chanson) = (2)> then
-> play sound (chanson2 v) until done
+> if <(song) = (2)> then
+> play sound (song2 v) until done
 > else
-> +play sound (chanson3 v) until done
+> +play sound (song3 v) until done
 > end
 > end
 > end
@@ -176,21 +176,21 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> when I receive (jouer musique v)
+> when I receive (play music v)
 > forever
-> if <(chanson) > (3)> then
-> set [chanson v] to (1)
+> if <(song) > (3)> then
+> set [song v] to (1)
 > end
-> if <(chanson) = (1)> then
-> play sound (chanson1 v) until done
+> if <(song) = (1)> then
+> play sound (song1 v) until done
 > else
-> if <(chanson) = (2)> then
-> play sound (chanson2 v) until done
+> if <(song) = (2)> then
+> play sound (song2 v) until done
 > else
-> play sound (chason3 v) until done
+> play sound (song3 v) until done
 > end
 > end
-> +change [chanson v] by (1)
+> +change [song v] by (1)
 > end
 > ```
 
@@ -211,7 +211,7 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > ```blocks3
 > +when green flag clicked
 > +forever
-> +set volume to (volume de la musique) %
+> +set volume to (music volume) %
 > end
 > ```
 
@@ -227,7 +227,7 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 >
 > ```blocks3
 > +when green flag clicked
-> +set drag mode [non glissable v]
+> +set drag mode [not draggable v]
 > ```
 
 > [!TASK]
@@ -238,7 +238,7 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 >
 > ```blocks3
 > +when this sprite clicked
-> +broadcast (passer v)
+> +broadcast (skip v)
 > ```
 
 > [!TASK]
@@ -248,7 +248,7 @@ Ajoute une musique d'ambiance, un curseur de volume et un bouton permettant de p
 > <img src="images/stage.png" alt="The Stage in the Sprite pane." width="82" height="108" style="object-fit: contain;">
 >
 > ```blocks3
-> +when I receive (passer v)
+> +when I receive (skip v)
 > +stop all sounds
 > ```
 >
